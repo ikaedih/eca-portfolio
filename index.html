@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>𝖊𝖗𝖎𝖈𝖆'𝖘 𝖕𝖔𝖗𝖋𝖔𝖑𝖎𝖔 ˚୨୧⋆｡˚ ⋆</title>
+    <link rel="icon" type="image/png" href="mitsuri.png">
+    
+    <link href="https://fonts.googleapis.com/css2?family=VT323&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --bg-pink: #fce4ec; 
+            --border-green: #c8e6c9;
+            --btn-green: #dcedc8; 
+            --text-brown: #5d4037; 
+            --white: #ffffff;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: "Trebuchet MS", sans-serif; 
+            background-image: url('pinkish.jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            color: var(--text-brown);
+            display: flex;
+            min-height: 100vh;
+            overflow: hidden;
+        }
+
+        nav {
+            width: 280px; 
+            background-color: var(--white);
+            border-right: 4px solid var(--border-green);
+            padding: 40px 15px; 
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            height: 100vh;
+            box-sizing: border-box;
+            z-index: 10;
+        }
+
+        .profile-img {
+            width: 120px;
+            height: 120px;
+            border: 3px solid var(--border-green);
+            border-radius: 15px;
+            margin-bottom: 20px;
+            background-color: #fff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+
+        h1 {
+            font-family: 'VT323', monospace;
+            font-size: 1.8rem;
+            text-align: center;
+            margin-bottom: 30px;
+            text-transform: uppercase;
+            letter-spacing: 1px; 
+            font-weight: normal;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            line-height: 1.1;
+            width: 100%; 
+        }
+
+        .nav-links { width: 100%; }
+
+        .nav-links a {
+            display: block;
+            text-decoration: none;
+            color: var(--text-brown);
+            background-color: var(--btn-green);
+            padding: 12px;
+            margin: 10px 0;
+            text-align: center;
+            border: 2px solid var(--border-green);
+            border-radius: 8px;
+            transition: transform 0.2s;
+            cursor: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="%23ff80ab"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>'), auto;
+            font-family: "Trebuchet MS", sans-serif; 
+        }
+
+        .nav-links a:hover {
+            transform: scale(1.05);
+            background-color: #ffc0cb;
+        }
+
+        main {
+            flex-grow: 1;
+            padding: 40px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        #content-frame {
+            width: 100%;
+            max-width: 900px;
+            height: 85vh;
+            border: none;
+            border-radius: 20px;
+            overflow-y: auto; 
+            background: transparent;
+        }
+    </style>
+
+</head>
+<body>
+    <nav>
+        <div class="profile-img">
+            <img src="love.png" alt="mitsuri and iguro" width="100%" height="auto"> 
+        </div>
+        
+        <h1>
+            <span>✿ ERICA'S HUMBLE ABODE ✿</span>
+        </h1>
+
+        <div class="nav-links">
+            <a href="home.html" target="main-window">Home</a>
+            <a href="my_projects.html" target="main-window">My Projects</a>
+            <a href="about_me.html" target="main-window">About Me</a>
+            <a href="contacts.html" target="main-window">Contacts</a>
+        </div>
+    </nav>
+
+    <main>
+        <iframe src="home.html" name="main-window" id="content-frame"></iframe>
+    </main>
+</body>
+</html>

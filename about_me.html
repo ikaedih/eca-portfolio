@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>about me! 🌸</title>
+    <link rel="icon" type="image/png" href="mitsuricute.png">
+    
+    <link href="https://fonts.googleapis.com/css2?family=VT323&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --bg-pink: #fce4ec; 
+            --border-green: #c8e6c9; 
+            --btn-green: #dcedc8; 
+            --text-brown: #5d4037; 
+            --white: #ffffff;
+            --accent-green: #8fbc8f;
+            --sticker-pink: #ff78af; 
+        }
+
+        @keyframes pageFade {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes wiggle {
+            0% { transform: rotate(1deg); }
+            50% { transform: rotate(-1deg); }
+            100% { transform: rotate(1deg); }
+        }
+
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-5px); }
+            100% { transform: translateY(0px); }
+        }
+
+        body {
+            margin: 0;
+            padding: 40px 20px;
+            font-family: "Trebuchet MS", sans-serif;
+            background: transparent;
+            color: var(--text-brown);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            animation: pageFade 1s ease-out;
+        }
+
+        .slambook-page {
+            background-color: var(--white);
+            width: 100%;
+            max-width: 750px;
+            border: 2px solid #eee;
+            padding: 50px;
+            box-shadow: 15px 15px 0px var(--btn-green); 
+            position: relative;
+            overflow: hidden; 
+        }
+
+        .slambook-page::before {
+            content: "";
+            position: absolute;
+            top: 10px;
+            right: -30px;
+            width: 150px;
+            height: 40px;
+            background: rgba(200, 230, 201, 0.6);
+            transform: rotate(45deg);
+            border: 1px dashed white;
+        }
+
+        .header-title {
+            text-align: center;
+            font-family: 'VT323', monospace;
+            font-size: 3rem;
+            color: var(--sticker-pink); 
+            margin-bottom: 20px;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            text-shadow: 2px 2px 0px #fff, 4px 4px 0px var(--bg-pink);
+            animation: float 3s ease-in-out infinite;
+        }
+
+        .grid-container {
+            display: grid;
+            grid-template-columns: 1.2fr 1fr;
+            gap: 30px;
+        }
+
+        h3 {
+            font-family: 'VT323', monospace;
+            font-size: 1.8rem;
+            font-weight: normal;
+            text-transform: uppercase;
+            color: var(--sticker-pink); 
+            margin-bottom: 10px;
+            border-bottom: 2px dashed var(--sticker-pink); 
+            display: inline-block;
+            letter-spacing: 1px;
+        }
+
+        .info-group {
+            margin-bottom: 12px;
+            font-size: 0.95rem;
+            display: flex;
+            transition: transform 0.2s ease;
+        }
+
+        .info-group:hover {
+            transform: translateX(5px);
+            color: var(--sticker-pink);
+        }
+
+        .label { font-weight: bold; white-space: nowrap; margin-right: 5px; color: var(--accent-green); }
+        
+        .dotted-line {
+            border-bottom: 1px dotted var(--text-brown);
+            flex-grow: 1;
+            padding-left: 5px;
+        }
+
+        .favorites-box {
+            background-color: #fff9fb;
+            border: 2px dashed var(--sticker-pink);
+            padding: 25px;
+            position: relative;
+            box-shadow: 5px 5px 0px var(--bg-pink);
+            transform: rotate(1deg);
+            animation: wiggle 4s ease-in-out infinite;
+        }
+
+        .favorites-box::after {
+            content: "♥";
+            position: absolute;
+            bottom: -10px;
+            right: -10px;
+            background: var(--sticker-pink);
+            color: white;
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 1.2rem;
+            box-shadow: 2px 2px 0px rgba(0,0,0,0.1);
+        }
+
+        .favorites-box h3 { color: var(--sticker-pink); border-bottom: none; }
+
+        .hobbies-area {
+            text-align: center;
+            margin: 30px 0;
+            padding: 0 40px;
+        }
+
+        .brown-scrap {
+            background-color: #ffb6c1; 
+            color: var(--text-brown);
+            padding: 50px;
+            margin: 20px -50px -50px -50px;
+            position: relative;
+            clip-path: polygon(0% 15%, 5% 5%, 10% 15%, 15% 5%, 20% 15%, 100% 5%, 100% 100%, 0% 100%);
+            transition: padding-top 0.3s ease;
+        }
+
+        .brown-scrap:hover {
+            padding-top: 60px; 
+        }
+
+        .brown-scrap h3 { color: var(--brown); border-color: var(--white); text-shadow: 1px 1px 0px var(--text-brown); }
+        .brown-scrap .dotted-line { border-color: rgba(255,255,255,0.7); color: brown; }
+        .brown-scrap .label { color: brown; }
+    </style>
+
+</head>
+<body>
+    <div class="slambook-page">
+        <div class="header-title">✿ ABOUT ME ✿</div>
+
+        <div class="grid-container">
+            <div class="left-col">
+                <section>
+                    <h3>PERSONAL INFO</h3>
+                    <div class="info-group"><span class="label">Name:</span> <span class="dotted-line">Maria Erica L. Arciaga</span></div>
+                    <div class="info-group"><span class="label">Nickname(s):</span> <span class="dotted-line">Eca / Rica / Ecang / Cang</span></div>
+                    <div class="info-group"><span class="label">Birthday:</span> <span class="dotted-line">October 18, 2006</span></div>
+                    <div class="info-group"><span class="label">Age:</span> <span class="dotted-line">19</span></div>
+                    <div class="info-group"><span class="label">Zodiac Sign:</span> <span class="dotted-line">Libra</span></div>
+                </section>
+
+                <section style="margin-top: 25px;">
+                    <h3>MBTI</h3>
+                    <div class="info-group"><span class="label">MBTI Type:</span> <span class="dotted-line">ENFP-T</span></div>
+                    <div class="info-group"><span class="label">Key Traits:</span> <span class="dotted-line">Observative, Enthusiastic, Intuitive</span></div>
+                </section>
+
+                <section style="margin-top: 25px;">
+                    <h3>PERSONAL TRAITS</h3>
+                    <div class="info-group"><span class="label">Strengths:</span> <span class="dotted-line">Perceptive, Curious</span></div>
+                    <div class="info-group"><span class="label">Weaknesses:</span> <span class="dotted-line">Overthinker, Emotional, Sensitive</span></div>
+                    <div class="info-group"><span class="label">Goals:</span> <span class="dotted-line">To be successful and happy, living with no regrets in life</span></div>
+                    <div class="info-group"><span class="label">Dream Job:</span> <span class="dotted-line">Game Developer</span></div>
+                </section>
+            </div>
+
+            <div class="favorites-box">
+                <h3>FAVORITES</h3>
+                <div class="info-group"><span class="label">Color:</span> <span class="dotted-line">Pink & Green</span></div>
+                <div class="info-group"><span class="label">Food:</span> <span class="dotted-line">Sweets, Spicy foods</span></div>
+                <div class="info-group"><span class="label">Movie:</span> <span class="dotted-line">All Tinkerbell movies</span></div>
+                <div class="info-group"><span class="label">Series:</span> <span class="dotted-line">Stranger Things</span></div>
+                <div class="info-group"><span class="label">Season:</span> <span class="dotted-line">Spring</span></div>
+            </div>
+        </div>
+
+        <div class="hobbies-area">
+            <h3>HOBBIES & INTERESTS</h3>
+            <div class="info-group"><span class="label">Hobbies:</span> <span class="dotted-line">Gaming, Writing, Reading</span></div>
+            <div class="info-group"><span class="label">Interests:</span> <span class="dotted-line">Aliens, Scientific Discoveries, Universe, Theories</span></div>
+        </div>
+
+        <div class="brown-scrap">
+            <h3>FUN FACTS</h3>
+            <div class="info-group"><span class="label">✭</span> <span class="dotted-line">Daydreamer</span></div>
+            <div class="info-group"><span class="label">✭</span> <span class="dotted-line">Night owl</span></div>
+            <div class="info-group"><span class="label">✭</span> <span class="dotted-line">I hate my first name</span></div>
+            <div class="info-group"><span class="label">✭</span> <span class="dotted-line">My favorite colors are pink and green, but most of my things are not those colors</span></div>
+        </div>
+    </div>
+
+</body>
+</html>

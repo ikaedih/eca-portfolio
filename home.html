@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link href="https://fonts.googleapis.com/css2?family=VT323&display=swap" rel="stylesheet">
+
+    <style>
+        @keyframes slideFadeUp {
+            0% { 
+                opacity: 0; 
+                transform: translateY(30px) scale(0.95); 
+            }
+            100% { 
+                opacity: 1; 
+                transform: translateY(0) scale(1); 
+            }
+        }
+
+        @keyframes gentleFloat {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+        }
+
+        body {
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            font-family: "Trebuchet MS", sans-serif;
+            background: transparent; 
+        }
+
+        .content-card {
+            background-color: white;
+            border: 3px solid #c8e6c9;
+            padding: 40px;
+            max-width: 500px;
+            border-radius: 20px;
+            box-shadow: 10px 10px 0px #c8e6c9;
+            color: #5d4037;
+            
+            animation: slideFadeUp 0.8s ease-out forwards, 
+                       gentleFloat 5s ease-in-out infinite 0.8s;
+        }
+        
+        h2 { 
+            font-family: 'VT323', monospace;
+            font-size: 2.2rem;
+            font-weight: normal;
+            margin-top: 0; 
+            border-bottom: 2px solid #fce4ec; 
+            padding-bottom: 10px; 
+            text-align: center;
+            color: #ff78af;
+        }
+
+        p {
+            line-height: 1.6;
+            font-size: 1.05rem;
+        }
+
+        footer { 
+            font-family: 'VT323', monospace;
+            font-size: 1.4rem;
+            margin-top: 30px; 
+            font-style: normal;
+            text-align: center;
+            color: #ff78af;
+        }
+    </style>
+
+</head>
+<body>
+    <div class="content-card">
+        <h2>♡ Hello! ♡</h2>
+        <p>Welcome to my site! Feel free to click on the navigation links to the left to explore my latest projects, learn a bit more about me, or find out how to get in touch!</p>
+        <footer>˗ˏˋ set your heart ablaze ˎˊ˗</footer>
+    </div>
+</body>
+</html>

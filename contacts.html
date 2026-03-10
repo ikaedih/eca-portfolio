@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>contacts ◛⑅·˚ ༘ ♡</title>
+    <link rel="icon" type="image/png" href="mitsuwu.png">
+    
+    <link href="https://fonts.googleapis.com/css2?family=VT323&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --bg-pink: #fce4ec;
+            --accent-green: #dcedc8;
+            --dark-green: #a8bc90;
+            --text-brown: #5d4037;
+            --border-white: #ffffff;
+            --btn-green: #c5e1a5; 
+            --sticker-pink: #ff78af; 
+        }
+
+        @keyframes cardEntrance {
+            0% { opacity: 0; transform: scale(0.9); }
+            100% { opacity: 1; transform: scale(1); }
+        }
+
+        @keyframes floating {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-8px); }
+            100% { transform: translateY(0px); }
+        }
+
+        @keyframes slideIn {
+            0% { opacity: 0; transform: translateY(20px); }
+            100% { opacity: 1; transform: translateY(0); }
+        }
+
+        body {
+            margin: 0;
+            font-family: "Trebuchet MS", sans-serif;
+            background: transparent; 
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            color: var(--text-brown);
+            overflow: hidden;
+        }
+
+        .contact-card {
+            background: white;
+            width: 90%;
+            max-width: 450px;
+            padding: 40px;
+            border-radius: 30px;
+            box-shadow: 12px 12px 0px var(--accent-green);
+            border: 4px solid var(--border-white);
+            text-align: center;
+            animation: cardEntrance 0.8s ease-out forwards, 
+                       floating 4s ease-in-out infinite 0.8s;
+        }
+
+        h2 {
+            font-family: 'VT323', monospace;
+            margin-top: 0;
+            font-size: 2.8rem;
+            font-weight: normal; 
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: var(--sticker-pink);
+            border-bottom: 3px dashed var(--sticker-pink);
+            padding-bottom: 15px;
+            margin-bottom: 25px;
+        }
+
+        .links-grid {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .social-link {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 12px 25px;
+            background-color: #fdfafd;
+            border: 2px solid var(--accent-green);
+            border-radius: 50px;
+            text-decoration: none;
+            color: var(--text-brown);
+            font-weight: 600;
+            transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            font-size: 0.95rem;
+            opacity: 0;
+            animation: slideIn 0.5s ease-out forwards;
+            cursor: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="%23ff80ab"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>'), auto;
+        }
+
+        .social-link:nth-child(1) { animation-delay: 0.3s; }
+        .social-link:nth-child(2) { animation-delay: 0.4s; }
+        .social-link:nth-child(3) { animation-delay: 0.5s; }
+        .social-link:nth-child(4) { animation-delay: 0.6s; }
+        .social-link:nth-child(5) { animation-delay: 0.7s; }
+        .social-link:nth-child(6) { animation-delay: 0.8s; }
+
+        .social-link:hover {
+            background-color: #ffc0cb;
+            transform: scale(1.05);
+            border-color: #ffc0cb;
+            box-shadow: 0px 5px 15px rgba(255, 192, 203, 0.5);
+        }
+
+        .icon-circle {
+            background: white;
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 0.85rem;
+            border: 1.5px solid var(--accent-green);
+        }
+
+        .footer-note {
+            font-size: 0.85rem;
+            margin-top: 25px;
+            font-style: italic;
+            opacity: 0.8;
+        }
+    </style>
+
+</head>
+<body>
+
+    <div class="contact-card">
+        <h2>♡ GET IN TOUCH ♡</h2>
+        
+        <div class="links-grid">
+            <a href="https://www.facebook.com/ika.edih" class="social-link" target="_blank">
+                <span class="icon-circle">fb</span>
+                <span>Erica Arciaga</span>
+            </a>
+            <a href="https://www.instagram.com/ikaedih_/" class="social-link" target="_blank">
+                <span class="icon-circle">ig</span>
+                <span>ikaedih_</span>
+            </a>
+            <a href="https://www.tiktok.com/@hihidedeaakiki" class="social-link" target="_blank">
+                <span class="icon-circle">tt</span>
+                <span>ecanf</span>
+            </a>
+            <div class="social-link">
+                <span class="icon-circle">dc</span>
+                <span>euriwcaur</span>
+            </div>
+            <div class="social-link">
+                <span class="icon-circle">ph</span>
+                <span>+63 995 819 2875</span>
+            </div>
+            <div class="social-link">
+                <span class="icon-circle">@</span>
+                <span>arciagamariaerica447@gmail.com</span>
+            </div>
+        </div>
+
+        <p class="footer-note">─── ･ ｡ﾟ☆: *.☽ .* :☆ﾟ. ───</p>
+    </div>
+
+</body>
+</html>
